@@ -5,7 +5,7 @@ import Link from "next/link";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { FaTiktok } from "react-icons/fa6";
 
-// ✅ Ecommerce Store contact (Pakistan)
+// ✅ Crownstics contact (Pakistan)
 const DISPLAY_PHONE = storeConfig.phone;
 const WHATSAPP_NUMBER = storeConfig.whatsapp; // demo phone in international format (no +)
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
@@ -33,12 +33,9 @@ export function Footer() {
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           {/* Brand */}
           <div className="space-y-3">
-            <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              Ecommerce <span className="text-slate-500">Store</span>
-            </p>
+            <p className="text-lg font-extrabold tracking-tight text-slate-900">{storeConfig.name}</p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
-              Premium essentials with simple shopping — trusted orders, clear communication,
-              and fast support across Pakistan.
+              Fashionable everyday outfits with clear communication and friendly support across Pakistan.
             </p>
 
             {/* Social */}
@@ -57,7 +54,7 @@ export function Footer() {
                   <FaFacebook className="h-4 w-4" />
                 </a>
 
-                <a
+                {INSTAGRAM_LINK && <a
                   href={INSTAGRAM_LINK}
                   target="_blank"
                   rel="noreferrer"
@@ -65,9 +62,9 @@ export function Footer() {
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
                 >
                   <FaInstagram className="h-4 w-4" />
-                </a>
+                </a>}
 
-                <a
+                {TIKTOK_LINK && <a
                   href={TIKTOK_LINK}
                   target="_blank"
                   rel="noreferrer"
@@ -75,7 +72,7 @@ export function Footer() {
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
                 >
                   <FaTiktok className="h-4 w-4" />
-                </a>
+                </a>}
 
                 <a
                   href={WHATSAPP_LINK}
@@ -151,11 +148,11 @@ export function Footer() {
                     WhatsApp: {DISPLAY_PHONE}
                   </a>
                 </li>
-                <li>
+                {EMAIL && <li>
                   <a href={EMAIL_LINK} className="text-slate-600 hover:text-slate-900 transition-colors">
                     Email: {EMAIL}
                   </a>
-                </li>
+                </li>}
               </ul>
             </div>
           </div>
@@ -165,7 +162,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-slate-200/70 bg-white/50">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-          <p>© {new Date().getFullYear()} Ecommerce Store. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} {storeConfig.name}. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
             <a

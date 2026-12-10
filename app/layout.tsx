@@ -9,18 +9,17 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "Crownstics",
+    template: "%s • Crownstics",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "Crownstics brings fashionable everyday outfits together with simple shopping.",
+  applicationName: "Crownstics",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
-    "Bags",
-    "Backpacks",
-    "Wallets",
-    "Ecommerce",
+    "Crownstics",
+    "Fashion",
+    "Shirts",
+    "Trousers",
+    "Everyday outfits",
     "Pakistan",
     "Online Store",
   ],
@@ -31,23 +30,23 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png", // optional (add in /public if you want)
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "Crownstics",
+    description: "Crownstics brings fashionable everyday outfits together with simple shopping.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "Crownstics",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "Crownstics",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "Crownstics",
+    description: "Crownstics brings fashionable everyday outfits together with simple shopping.",
     images: ["/og.png"], // optional
   },
 };

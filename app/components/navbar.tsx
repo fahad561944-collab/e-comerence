@@ -19,6 +19,7 @@ import {
 } from "react-icons/fi";
 import { MdAdminPanelSettings } from "react-icons/md";
 import { readGuestCart } from "@/lib/guest-storage";
+import { storeConfig } from "@/lib/store-config";
 
 export function Navbar() {
   const { data: session, status } = useSession();
@@ -183,21 +184,21 @@ export function Navbar() {
       <div className="store-header-row relative mx-auto flex h-18 max-w-7xl items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4 sm:px-6 lg:px-8">
         {/* Brand */}
         <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
-          <div className="relative h-9 w-9 shrink-0 sm:h-11 sm:w-11">
+          <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl sm:h-12 sm:w-12">
             <Image
               src="/store-logo.svg"
-              alt="Ecommerce Store logo"
+              alt="FNB logo"
               fill
-              className="object-contain transition-transform duration-300 group-hover:scale-105"
+              className="object-cover transition-transform duration-300 group-hover:scale-105"
               priority
             />
           </div>
           <div className="min-w-0 leading-tight">
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
-              Ecommerce <span className="text-slate-500">Store</span>
+              {storeConfig.name}
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
-              Premium essentials • simple shopping
+              Fashionable • everyday ready
             </p>
           </div>
         </Link>
@@ -350,7 +351,7 @@ export function Navbar() {
                   <FiUser className="h-3 w-3" /> {user?.name ?? "Account"}
                 </span>
               ) : (
-                "Welcome to Ecommerce Store"
+                "Welcome to Crownstics"
               )}
             </p>
           </div>
